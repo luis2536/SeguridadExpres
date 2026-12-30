@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Frío Carnes Seguridad</string>
+    <string name="company_legal_name">Embutidos Frío Carnes, C.A.</string>
+    <string name="company_rif">RIF J-30788196-8</string>
+    <string name="company_location">Santa Cruz Industrial Zone, Aragua</string>
+    <string name="biometric_title">Frío Carnes Biometric Check</string>
+    <string name="biometric_subtitle">Authenticate identity to unlock operational node</string>
+    <string name="nav_control">Command</string>
+    <string name="nav_operations">Operations</string>
+    <string name="nav_cecom">CECOM</string>
+    <string name="nav_audit">Audit</string>
+    <string name="validation_locked_lince">LOCKED: Requires Lince 1 &amp; Lince 2 dual validation</string>
+</resources>

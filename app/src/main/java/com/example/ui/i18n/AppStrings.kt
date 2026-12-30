@@ -1,0 +1,115 @@
+package com.example.ui.i18n
+
+import com.example.domain.model.AppLanguage
+
+data class AppStrings(
+    val appTitle: String,
+    val companySubtitle: String,
+    val selectRoleHeader: String,
+    val biometricPromptBtn: String,
+    val biometricUnavailableBtn: String,
+    val activeGateLabel: String,
+    val navCommand: String,
+    val navOperations: String,
+    val navCecom: String,
+    val navAudit: String,
+    val dualLinceRuleBanner: String,
+    val fleetSummaryTitle: String,
+    val gatesMatrixTitle: String,
+    val validationQueueTitle: String,
+    val exportPdfBtn: String,
+    val exportCsvBtn: String,
+    val opTabDispatch: String,
+    val opTabMaterials: String,
+    val opTabSupplies: String,
+    val opTabHumanHealth: String,
+    val searchDriversHint: String,
+    val cecomCctvTitle: String,
+    val tailscaleMeshTitle: String,
+    val personnelConfigTitle: String,
+    val directoryTitle: String,
+    val auditTrailTitle: String,
+    val aiAssistantTitle: String,
+    val rapidIncidentTitle: String,
+    val approveBtn: String,
+    val rejectBtn: String,
+    val syncTailscaleBtn: String,
+    val logoutBtn: String
+)
+
+object LocalizationProvider {
+    private val esLa = AppStrings(
+        appTitle = "Frío Carnes Seguridad",
+        companySubtitle = "EMBUTIDOS FRÍO CARNES, C.A. • RIF J-30788196-8 • SANTA CRUZ, ARAGUA",
+        selectRoleHeader = "AUTENTICACIÓN DE PUESTO OPERATIVO (LINCE / PCP / SEGUMAX)",
+        biometricPromptBtn = "INGRESAR CON HUELLA / BIOMETRÍA",
+        biometricUnavailableBtn = "INGRESO DIRECTO (SIN BIOMETRÍA EN EQUIPO)",
+        activeGateLabel = "ACCESO / PORTÓN ASIGNADO",
+        navCommand = "Control",
+        navOperations = "Módulos",
+        navCecom = "CECOM",
+        navAudit = "Auditoría",
+        dualLinceRuleBanner = "REGLA ZERO-TRUST: Salidas y despachos permanecen BLOQUEADOS hasta validación dual de Lince 1 y Lince 2.",
+        fleetSummaryTitle = "FLOTA EMPRESARIAL (10 UNIDADES)",
+        gatesMatrixTitle = "CONTROL DE PORTONES Y ACCESOS",
+        validationQueueTitle = "COLA DE VALIDACIÓN (DESPACHOS Y MATERIALES)",
+        exportPdfBtn = "PDF EMPRESARIAL",
+        exportCsvBtn = "EXPORTAR CSV",
+        opTabDispatch = "Despacho",
+        opTabMaterials = "Materiales",
+        opTabSupplies = "Insumos",
+        opTabHumanHealth = "GGHH/SSL",
+        searchDriversHint = "Buscar chofer por nombre, C.I., placa o teléfono...",
+        cecomCctvTitle = "CECOM CCTV — CÁMARAS IP DE PLANTA",
+        tailscaleMeshTitle = "NODO PRINCIPAL TAILSCALE (LINCE 1 MESH)",
+        personnelConfigTitle = "CONFIGURACIÓN DE PERSONAL Y MANDOS",
+        directoryTitle = "DIRECTORIO OPERATIVO OFFLINE (EXT. 100–175)",
+        auditTrailTitle = "BITÁCORA INMUTABLE SHA-256",
+        aiAssistantTitle = "ASISTENTE GEMINI AI — CONTROL DE PÉRDIDAS",
+        rapidIncidentTitle = "REPORTE RÁPIDO DE NOVEDADES (PCP / LINCE / SEGUMAX)",
+        approveBtn = "VALIDAR",
+        rejectBtn = "RECHAZAR",
+        syncTailscaleBtn = "SINCRONIZAR CON NODO LINCE 1",
+        logoutBtn = "CERRAR TURNO"
+    )
+
+    private val en = AppStrings(
+        appTitle = "Frío Carnes Security",
+        companySubtitle = "EMBUTIDOS FRÍO CARNES, C.A. • RIF J-30788196-8 • SANTA CRUZ, ARAGUA",
+        selectRoleHeader = "OPERATIONAL POST AUTHENTICATION (LINCE / PCP / SEGUMAX)",
+        biometricPromptBtn = "SIGN IN WITH BIOMETRICS",
+        biometricUnavailableBtn = "DIRECT ACCESS (NO DEVICE BIOMETRICS)",
+        activeGateLabel = "ASSIGNED GATE / POST",
+        navCommand = "Command",
+        navOperations = "Modules",
+        navCecom = "CECOM",
+        navAudit = "Audit",
+        dualLinceRuleBanner = "ZERO-TRUST RULE: Releases remain LOCKED until dual validation by Lince 1 and Lince 2.",
+        fleetSummaryTitle = "COMPANY FLEET (10 UNITS)",
+        gatesMatrixTitle = "GATES & PERIMETER ACCESS",
+        validationQueueTitle = "VALIDATION QUEUE (DISPATCH & MATERIALS)",
+        exportPdfBtn = "CORPORATE PDF",
+        exportCsvBtn = "EXPORT CSV",
+        opTabDispatch = "Dispatch",
+        opTabMaterials = "Materials",
+        opTabSupplies = "Supplies",
+        opTabHumanHealth = "HR/SSL",
+        searchDriversHint = "Search driver by name, ID, plate, or phone...",
+        cecomCctvTitle = "CECOM CCTV — PLANT IP CAMERAS",
+        tailscaleMeshTitle = "TAILSCALE PRINCIPAL NODE (LINCE 1 MESH)",
+        personnelConfigTitle = "COMMAND & PERSONNEL SETUP",
+        directoryTitle = "OFFLINE EXTENSION DIRECTORY (EXT. 100–175)",
+        auditTrailTitle = "IMMUTABLE SHA-256 AUDIT LOG",
+        aiAssistantTitle = "GEMINI AI ASSISTANT — LOSS PREVENTION",
+        rapidIncidentTitle = "RAPID INCIDENT REPORT (PCP / LINCE / SEGUMAX)",
+        approveBtn = "VALIDATE",
+        rejectBtn = "REJECT",
+        syncTailscaleBtn = "SYNC WITH LINCE 1 NODE",
+        logoutBtn = "END SHIFT"
+    )
+
+    fun get(language: AppLanguage): AppStrings = when (language) {
+        AppLanguage.ES_LA -> esLa
+        AppLanguage.EN -> en
+    }
+}

@@ -2,28 +2,24 @@ package com.example.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-val Purple80 = Color(0xFFD0BCFF)
-val PurpleGrey80 = Color(0xFFCCC2DC)
-val Pink80 = Color(0xFFEFB8C8)
+// Frío Carnes Industrial Cold-Chain & Security Command Palette
+val ObsidianBg = Color(0xFF060A12)
+val SurfacePanel = Color(0xFF0E1624)
+val SurfaceElevated = Color(0xFF162032)
+val CardBorder = Color(0x3300E5FF)
+val SubtleBorder = Color(0xFF1E293B)
 
-val Purple40 = Color(0xFF6650a4)
-val PurpleGrey40 = Color(0xFF625b71)
-val Pink40 = Color(0xFF7D5260)
+val CryoCyan = Color(0xFF00E5FF)
+val ColdBlue = Color(0xFF2979FF)
+val LinceGold = Color(0xFFFFB300)
+val EmeraldValid = Color(0xFF00E676)
+val CrimsonAlert = Color(0xFFFF3D57)
+val PorcinaPurple = Color(0xFF9D4EDD)
 
-// Tactical Cyberpunk Palette - Sentinel Master Pro
-val NeonBlue = Color(0xFF0075FF)
-val NeonCyan = Color(0xFF00F5FF)
-val NeonGreen = Color(0xFF10B981)
-val NeonRed = Color(0xFFFF2A2A)
-val NeonAmber = Color(0xFFFFB700)
-val BGDeep = Color(0xFF020617)
-val CardBg = Color(0xE60F172A)
-val GlassBorder = Color(0x3300F5FF)
-val DarkGray = Color(0xFF1E293B)
-val LightSlate = Color(0xFFE2E8F0)
-val MutedText = Color(0xFF94A3B8)
-val PurplePill = Color(0xFF8B5CF6)
-val PurplePillBg = Color(0x268B5CF6)
-val GreenPillBg = Color(0x2610B981)
-val RedPillBg = Color(0x26FF2A2A)
+val TextPrimary = Color(0xFFF1F5F9)
+val TextMuted = Color(0xFF94A3B8)
 
+val GreenPillBg = Color(0x2600E676)
+val RedPillBg = Color(0x26FF3D57)
+val AmberPillBg = Color(0x26FFB300)
+val CyanPillBg = Color(0x2600E5FF)

@@ -1,3 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Sentinel Tactical Core</string>
+    <string name="app_name">Frío Carnes Seguridad</string>
+    <string name="company_legal_name">Embutidos Frío Carnes, C.A.</string>
+    <string name="company_rif">RIF J-30788196-8</string>
+    <string name="company_location">Zona Industrial Santa Cruz, Aragua</string>
+    <string name="biometric_title">Verificación Biométrica Frío Carnes</string>
+    <string name="biometric_subtitle">Autentique su identidad para acceder al nodo operativo</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_operations">Operaciones</string>
+    <string name="nav_cecom">CECOM</string>
+    <string name="nav_audit">Auditoría</string>
+    <string name="validation_locked_lince">BLOQUEADO: Requiere validación de Lince 1 y Lince 2</string>
 </resources>

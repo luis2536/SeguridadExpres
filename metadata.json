@@ -1,6 +1,6 @@
 {
-  "name": "Sentinel Tactical Core",
-  "description": "Tactical Core control system, driver ingress validation, and telemetry dashboard for Syntropy Lab.",
+  "name": "Frío Carnes Seguridad",
+  "description": "Sistema Local-First de Seguridad Física, Control de Pérdidas, Garita, Despacho, CECOM CCTV y Operaciones para Embutidos Frío Carnes, C.A. (RIF J-30788196-8).",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
 }

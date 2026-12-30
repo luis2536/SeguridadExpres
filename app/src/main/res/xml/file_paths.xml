@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <external-files-path name="frio_carnes_docs" path="Documents/" />
+    <external-files-path name="frio_carnes_pics" path="Pictures/" />
+    <cache-path name="frio_carnes_cache" path="." />
+    <files-path name="frio_carnes_files" path="." />
+</paths>

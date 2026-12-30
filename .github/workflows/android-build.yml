@@ -5,10 +5,11 @@ on:
     branches: [ "main" ]
   pull_request:
     branches: [ "main" ]
+  workflow_dispatch:
 
 jobs:
   build:
-    name: Build & Validate Android Package
+    name: Build & Validate Android APK
     runs-on: ubuntu-latest
 
     steps:
@@ -22,6 +23,20 @@ jobs:
         distribution: 'temurin'
         cache: gradle
 
+    - name: Set up Android SDK & Accept Licenses
+      uses: android-actions/setup-android@v3
+      with:
+        packages: 'platforms;android-36 build-tools;36.0.0'
+
+    - name: Prepare Debug Keystore & Environment
+      run: |
+        if [ -f debug.keystore.base64 ] && [ ! -f debug.keystore ]; then
+          base64 -d debug.keystore.base64 > debug.keystore
+        fi
+        if [ ! -f .env ] && [ -f .env.example ]; then
+          cp .env.example .env
+        fi
+
     - name: Grant Execute Permission to Gradle Wrapper
       run: chmod +x gradlew
 
@@ -31,5 +46,19 @@ jobs:
     - name: Build Debug AAB
       run: ./gradlew bundleDebug --no-daemon
 
-    - name: Run Local JVM Unit Tests
+    - name: Run Local JVM & Robolectric Tests
       run: ./gradlew testDebugUnitTest --no-daemon
+
+    - name: Upload Debug APK Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: frio-carnes-seguridad-debug-apk
+        path: app/build/outputs/apk/debug/*.apk
+        if-no-files-found: error
+
+    - name: Upload Debug AAB Artifact
+      uses: actions/upload-artifact@v4
+      with:
+        name: frio-carnes-seguridad-debug-aab
+        path: app/build/outputs/bundle/debug/*.aab
+        if-no-files-found: warn
